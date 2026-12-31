@@ -4,7 +4,7 @@ I'm Josiah, a junior Computer Engineering student building a foundation in softw
 
 Currently self Teaching & Exploring: Python (building small projects and scripts), C++ (for game development and systems programming)
 
-Outside of trying to learn and expand my engineering skills I'm an avid reader and gamer, averaging 3 hours of reading ebooks on my phone a day and 1,131 hours in Valorant(guess my main there's a big hint) and 3298 hours in Apex Legends my most played games though the top spots for favorite games are reserved for Elden ring and Dishonored 1
+Outside of trying to learn and expand my engineering skills I'm an avid reader and gamer, averaging 3 hours of reading ebooks on my phone a day and 1,131 hours in Valorant and 3298 hours in Apex Legends my most played games though the top spots for favorite games are reserved for Elden ring, Dishonored 1, Citizen Sleep, and the Resident Evil games
 
 Fun Facts:
 - I'm a twin
